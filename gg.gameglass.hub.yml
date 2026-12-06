@@ -82,7 +82,7 @@ modules:
     sources:
       - type: file
         url: https://download.gameglass.gg/hub/GameGlass.deb
-        sha256: 3cd009fe9f81550a24a7dc9bf55cb1e305d95660c07e4b0d93d73d0a88841602
+        sha256: 0106061241a0ef357ed0daf9e7c1acb55530afb8703242579396e6113cee07bb
         dest-filename: GameGlass.deb
         x-checker-data:
           type: electron-updater
