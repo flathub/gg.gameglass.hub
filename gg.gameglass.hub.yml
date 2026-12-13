@@ -65,6 +65,7 @@ modules:
       - rm -f /app/gameglass-hub/chrome-sandbox
 
       - install -Dm755 gameglass-hub.sh /app/bin/gameglass-hub
+      - install -Dm644 fontconfig-local.conf /app/etc/fonts/local.conf
 
       - install -Dm644 usr/share/applications/*.desktop /app/share/applications/gg.gameglass.hub.desktop
       - desktop-file-edit --set-key=Exec --set-value='gameglass-hub %U' --set-icon=gg.gameglass.hub /app/share/applications/gg.gameglass.hub.desktop
@@ -90,5 +91,7 @@ modules:
           is-main-source: true
       - type: file
         path: gameglass-hub.sh
+      - type: file
+        path: fontconfig-local.conf
       - type: file
         path: LICENSE.txt
